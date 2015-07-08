@@ -8,7 +8,7 @@ Your mission is keep on meditated under the waterfall as long as you can.
 
 ### Gameplay Mechanics
 Touch the screen to use the special power that makes you body hard enough to destroy the obstacle from above.
-![錬](http://gyazo.com/d556d6469ccd1ee89c85c14968f597f7)
+![錬](http://i.gyazo.com/d556d6469ccd1ee89c85c14968f597f7.png)
 You cannot keep on touching the screen because the power uses meditation gauge and when it gets zero you'll be kicked out of the waterfall.
 Now your goal is to tap as short as possible when objective is just above you.
 When you got hit by the objectives, your meditation gauge will decrease much faster than you are using the power and get fainted for a second.
