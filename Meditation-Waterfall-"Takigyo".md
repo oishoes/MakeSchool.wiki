@@ -8,6 +8,7 @@ Your mission is keep on meditated under the waterfall as long as you can.
 
 ### Gameplay Mechanics
 Touch the screen to use "Special Power" that makes you body hard enough to destroy the obstacle from above.
+
 ![錬](http://i.gyazo.com/d556d6469ccd1ee89c85c14968f597f7.png)
 
 You cannot keep on touching the screen because the power uses meditation gauge and when it gets zero you'll be kicked out of the waterfall.
@@ -20,6 +21,7 @@ Listen to the sound of the evil guy drops objectives into the river above your w
 Tap the screen just as same timing as the sound you just heard.
 
 The will also be a multiplayer game.
+
 ![](http://www.info-toyama.com/doc/loculture/vol14/images/index/takigyo_img01.jpg)
 
 ### Level Design
