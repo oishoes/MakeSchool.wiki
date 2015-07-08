@@ -1,0 +1,45 @@
+## Game Design
+### Objective
+You are underneath a waterfall and there are objective rhythmically fallen from above.
+Your mission is keep on meditated under the waterfall as long as you can.
+
+![](https://spiritualjapan.files.wordpress.com/2013/05/kouryu1.jpg)
+> Takigyo, also called waterfall meditation, consists of standing underneath a waterfall - often strongly rapid - for a prolonged period of time wearing a uniform that is traditional to Buddhism. The purpose of "Takigyo" isn't to feel pleasure in the pain of the surging water, of course, but to clear your mind of all thought - a core teaching in Buddhism.)
+
+### Gameplay Mechanics
+Touch the screen to use the special power that makes you body hard enough to destroy the obstacle from above.
+![錬](http://gyazo.com/d556d6469ccd1ee89c85c14968f597f7)
+You cannot keep on touching the screen because the power uses meditation gauge and when it gets zero you'll be kicked out of the waterfall.
+Now your goal is to tap as short as possible when objective is just above you.
+When you got hit by the objectives, your meditation gauge will decrease much faster than you are using the power and get fainted for a second.
+
+It's a turn based game. Each turn 3 to 6 rocks will be fallen from above rhythmically.
+As long as you survive, it gets more harder to survive.
+Listen to the sound of the evil guy drops objectives into the river above your waterfall.
+Tap the screen just as same timing as the sound you just heard.
+
+### Level Design
+There will be recovery item between the rock and you can't get them while you are using your power.
+
+## Technical
+### Scenes
+* Main Menu
+* Gameplay
+### Controls/Input
+* Tap based controls
+  * Tap and Hold to Harden your character.
+### Classes/CCBs
+* Scenes
+  * Main Menu
+  * Level Select
+  * Gameplay
+* Nodes/Sprites
+  * 
+
+## MVP MileStone
+### Week 1
+### Week 2
+### Week 3
+### Week 4
+### Week 5
+### Week 6
