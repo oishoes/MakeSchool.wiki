@@ -30,10 +30,14 @@ There will be recovery item between the rock and you can't get them while you ar
 ## Technical
 ### Scenes
 * Main Menu
+  * Single Player Mode
+  * Multiplayer Mode
 * Gameplay
+
 ### Controls/Input
 * Tap based controls
   * Tap and Hold to Harden your character.
+
 ### Classes/CCBs
 * Scenes
   * Main Menu
