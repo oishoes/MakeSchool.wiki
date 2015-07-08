@@ -1,6 +1,6 @@
 ## Game Design
 ### Objective
-You are underneath a waterfall and there are objective rhythmically fallen from above.
+You are underneath a waterfall and there are obstacle rhythmically fallen from above.
 Your mission is keep on meditated under the waterfall as long as you can.
 
 ![](https://spiritualjapan.files.wordpress.com/2013/05/kouryu1.jpg)
@@ -12,12 +12,12 @@ Touch the screen to use "Special Power" that makes you body hard enough to destr
 ![錬](http://i.gyazo.com/0345073a51befe015b993251ff9e8392.gif)
 
 You cannot keep on touching the screen because the power uses meditation gauge and when it gets zero you'll be kicked out of the waterfall.
-Now your goal is to tap as short as possible when objective is just above you.
-When you got hit by the objectives, your meditation gauge will decrease much faster than you are using the power and get fainted for a second.
+Now your goal is to tap as short as possible when obstacle is just above you.
+When you got hit by the obstacles, your meditation gauge will decrease much faster than you are using the power and get fainted for a second.
 
 It's a turn based game. Each turn 3 to 6 rocks will be fallen from above rhythmically.
 As long as you survive, it gets more harder to survive.
-Listen to the sound of the evil guy drops objectives into the river above your waterfall.
+Listen to the sound of the evil guy drops obstacles into the river above your waterfall.
 Tap the screen just as same timing as the sound you just heard.
 
 The will also be a multiplayer game.
