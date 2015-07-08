@@ -19,6 +19,9 @@ As long as you survive, it gets more harder to survive.
 Listen to the sound of the evil guy drops objectives into the river above your waterfall.
 Tap the screen just as same timing as the sound you just heard.
 
+The will also be a multiplayer game.
+![](http://www.info-toyama.com/doc/loculture/vol14/images/index/takigyo_img01.jpg)
+
 ### Level Design
 There will be recovery item between the rock and you can't get them while you are using your power.
 
@@ -32,7 +35,6 @@ There will be recovery item between the rock and you can't get them while you ar
 ### Classes/CCBs
 * Scenes
   * Main Menu
-  * Level Select
   * Gameplay
 * Nodes/Sprites
   * 
