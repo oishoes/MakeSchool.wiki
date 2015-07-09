@@ -32,10 +32,10 @@ There will be recovery item between the rock and you can't get them while you ar
 
 ## Technical
 ### Scenes
-* Main Menu
-  * Single Player Mode
-  * Multiplayer Mode
-* Gameplay
+* Lobby
+* Single Player Game Scene
+* Multiplayer Lobby
+* Multiplayer Game Scene
 
 ### Controls/Input
 * Tap based controls
@@ -43,9 +43,11 @@ There will be recovery item between the rock and you can't get them while you ar
 
 ### Classes/CCBs
 * Scenes
-  * Main Menu
+  * Lobby
   * Gameplay
+  * Multiple Gameplay
 * Nodes/Sprites
+  * Lobby Button and Background
   * 
 
 ## MVP Milestones
@@ -56,8 +58,8 @@ There will be recovery item between the rock and you can't get them while you ar
 * Collision Check from fallen obstacle above
 
 ### Week 2 (7/20 - 7/24/2015) - _finishing a playable build_
-* Make patten for the obstacles
-* Put some items on the stage
+* Make rhythmical patten for the obstacles
+* GameCenter - Add High Scores
 * Add sound effects and BGM
 
 ### Week 3 (7/27 - 7/31/2015)
