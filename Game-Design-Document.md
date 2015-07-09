@@ -48,10 +48,34 @@ There will be recovery item between the rock and you can't get them while you ar
 * Nodes/Sprites
   * 
 
-## MVP MileStone
-### Week 1
-### Week 2
-### Week 3
-### Week 4
-### Week 5
-### Week 6
+## MVP Milestones
+### Week 1 (7/13 - 7/17/2015)
+* Implement title scene without arts.
+* Build simple GamePlay Stage
+* Tap the screen to use harden power
+* Collision Check from fallen obstacle above
+
+### Week 2 (7/20 - 7/24/2015) - _finishing a playable build_
+* Make patten for the obstacles
+* Put some items on the stage
+* Add sound effects and BGM
+
+### Week 3 (7/27 - 7/31/2015)
+* Prepare the lobby to matching
+* Sync up to 4 people
+* Make Multiplay GameScene
+
+### Week 4 (8/3 - 8/7/2015) - _finishing core gameplay_
+* Blush up images and animations
+* Add characters if possible
+* Improve network issues
+
+### Week 5 (8/10 - 8/14/2015)
+* Continue to refine animations, assets, and game balance
+* Integrate analytics
+* Screenshots
+* Write game description for App store
+
+### Week 6 (8/11 - 8/15/2014) - _finishing the polish_
+* Adjust the game balance
+* Determine what other polish is needed
