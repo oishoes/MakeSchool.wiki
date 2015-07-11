@@ -1,10 +1,9 @@
 # Meditation Waterfall "Takigyo"
 ## Game Design
 ### Objective
-You are underneath a waterfall and there are obstacle rhythmically fallen from above.
-Your mission is keep on meditated under the waterfall as long as you can.
-Touch any where in the screen to HARDEN your character and avoid being hit by the boulders.
-Harden only works while the screen is touched. Beware, Harden consumes meditation gauge.
+Mission of this game is to keep on meditated under a waterfall as long as you have Hit Point (Meditation Gauge).
+Touch any where in the screen to HARDEN your character just before you are hit by the boulders fallen from above.
+Harden only works while the screen is touched. Beware, Harden consumes HP.
 
 ![](https://spiritualjapan.files.wordpress.com/2013/05/kouryu1.jpg)
 > Takigyo, also called waterfall meditation, consists of standing underneath a waterfall - often strongly rapid - for a prolonged period of time wearing a uniform that is traditional to Buddhism. The purpose of "Takigyo" isn't to feel pleasure in the pain of the surging water, of course, but to clear your mind of all thought - a core teaching in Buddhism.)
