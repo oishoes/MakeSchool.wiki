@@ -51,7 +51,7 @@ There will be recovery item between the rock and you can't get them while you ar
 
 ## MVP Milestones
 ### Week 1 (7/13 - 7/17/2015)
-* Implement title scene without arts.
+* Implement title and gamescene
 * Build simple GamePlay Stage
 * Tap the screen to use harden power
 * Collision Check from fallen obstacle above
