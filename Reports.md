@@ -1,9 +1,9 @@
 1.  This week's plan
 (Milestone for the week)
-* Implement title and gamescene
-* Build simple GamePlay Stage
-* Tap the screen to use harden power
-* Collision Check from fallen obstacle above
+  * Implement title and gamescene
+  * Build simple GamePlay Stage
+  * Tap the screen to use harden power
+  * Collision Check from fallen obstacle above
 
 2.  Daily Review
 
