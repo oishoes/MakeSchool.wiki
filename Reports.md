@@ -2,7 +2,7 @@
 (Milestone for the week)
 
 2.  Daily Review
-      2.1  Mon
+2.1  Mon
 
              Liked -
              Learned -
