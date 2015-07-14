@@ -8,10 +8,10 @@
 
       2.1  Mon
 
-             Liked -
-             Learned -
-             Lacked -
-             Longed for -
+             Liked - I finished designing the layout of the game.
+             Learned - I figured out the size needed for the screen and made them with sketch. 
+             Lacked - How to make or code fallen rock. I should check Tetromino more.
+             Longed for - Same as above.
 
       2.2 Tue
 
