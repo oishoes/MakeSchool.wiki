@@ -1,6 +1,10 @@
 # Meditation Waterfall "Takigyo"
 ## Game Design
 ### Objective
+Short:
+You are under a waterfall and tap the screen just before you are hit by the rock fallen from above.
+
+Long:
 Mission of this game is to keep on meditated under a waterfall as long as you have Hit Point (Meditation Gauge).
 Touch any where in the screen to HARDEN your character just before you are hit by the boulders fallen from above.
 Harden only works while the screen is touched. Beware, Harden consumes HP.
