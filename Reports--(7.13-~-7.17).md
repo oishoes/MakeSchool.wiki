@@ -15,10 +15,10 @@
 
       2.2 Tue
 
-             Liked -
-             Learned -
-             Lacked -
-             Longed for -
+             Liked - I make a rock fallen from above and it went really well.
+             Learned - How to move, scale and animate sprites.
+             Lacked - I should have learnt more about cocos movements.
+             Longed for - Tutorial or a good website to learn more about cocos.
 
       2.3 Wed
 
