@@ -22,8 +22,8 @@
 
       2.3 Wed
 
-             Liked -
-             Learned -
+             Liked - I made the GameScene and touchEvent to the Button, positioned some ui elements, character state and improved waterfall particles.
+             Learned - Cocos2d's Node Scene stuff. 
              Lacked -
              Longed for -
 
