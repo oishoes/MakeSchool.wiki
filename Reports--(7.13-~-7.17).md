@@ -24,15 +24,15 @@
 
              Liked - I made the GameScene and touchEvent to the Button, positioned some ui elements, character state and improved waterfall particles.
              Learned - Cocos2d's Node Scene stuff. 
-             Lacked -
-             Longed for -
+             Lacked - Something went wrong with my code that the game sometimes gets down when entering.
+             Longed for - Wanted for more debugging techniques.
 
       2.4 Thu
 
-             Liked -
-             Learned -
-             Lacked -
-             Longed for -
+             Liked - Daniel told me some techniques for debugging and I fixed my bug.
+             Learned - Xcode debugging and some knowledge for initializing properties.
+             Lacked - Nothing.
+             Longed for - I will reexamine my bugged code if a have time.
 
       2.5 Fri
 
