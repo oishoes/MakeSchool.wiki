@@ -43,4 +43,6 @@
 
 3.  Week Review
 
-    Did you accomplish your goals for the week?  Why or why not?
+I did finish my goal for the next week and I talked with Daniel about what to do for the next week.
+I thought it would be more hard for me but I'm getting know more about cocos2dx and c++ everyday.
+I'm really enjoying making the small random part of the game which would(should) make people feel more entertaining.
