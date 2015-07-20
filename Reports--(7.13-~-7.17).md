@@ -36,10 +36,10 @@
 
       2.5 Fri
 
-             Liked -
-             Learned -
-             Lacked -
-             Longed for -
+             Liked - My game is getting stable every time and also getting know how to not get caught in a bug.
+             Learned - I made change to an each assets for scalable coding. I learned more about sprite animations.
+             Lacked - I sometimes got caught in pointer or memory leak bug and didn't get to fix it.
+             Longed for - Learn more about debugging.
 
 3.  Week Review
 
