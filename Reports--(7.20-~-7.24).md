@@ -9,10 +9,10 @@
 
       2.1  Mon
 
-             Liked - 
-             Learned - 
-             Lacked - 
-             Longed for - 
+             Liked - Add sound effect and bgm.
+             Learned - How to use simple sound engine. 
+             Lacked - I wasn't used to the c++ code designing and took time for it.
+             Longed for - I wish I could learn more about c++ object designing by using json files.
 
       2.2 Tue
 
