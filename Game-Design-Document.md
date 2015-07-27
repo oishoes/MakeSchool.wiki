@@ -62,7 +62,6 @@ There will be recovery item between the rock and you can't get them while you ar
 
 ### Week 2 (7/20 - 7/24/2015) - _finishing a playable build_
 * Make rhythmical patten for the obstacles
-* GameCenter - Add High Scores
 * Add sound effects and BGM
 
 ### Week 3 (7/27 - 7/31/2015)
