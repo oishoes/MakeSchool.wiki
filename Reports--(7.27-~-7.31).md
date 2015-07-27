@@ -43,6 +43,3 @@
              Longed for - 
 
 3.  Week Review
-
-
-I made the core game part of the game this week and now it's playable. I found out designing code before writing them would be really important in some case.(for like core part of the game) I also noticed how hard the level designing is. From next week, I'll be adding multiplay mode for the game.
