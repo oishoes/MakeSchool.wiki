@@ -2,7 +2,7 @@
 
 1.  This week's plan
  * Make rhythmical patten for the obstacles
- * GameCenter - Add High Scores
+ * learn how to make json file and use them
  * Add sound effects and BGM
 
 2.  Daily Review
@@ -37,9 +37,11 @@
 
       2.5 Fri
 
-             Liked - 
-             Learned - 
-             Lacked - 
-             Longed for - 
+             Liked - I joined the play testing and everyone enjoyed my game.
+             Learned - Everyone skipped my tutorial so I should add some kind of interactive one at first.
+             Lacked - Everything went well today.
+             Longed for - I need more time to improve my game.
 
 3.  Week Review
+
+             I made the core game part of the game this week and now it's playable. I found out designing code before writing them would be really important in some case.(for like core part of the game) I also noticed how hard the level designing is. From next week, I'll be adding multiplay mode for the game.
