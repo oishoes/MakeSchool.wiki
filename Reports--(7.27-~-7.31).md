@@ -38,8 +38,10 @@
       2.5 Fri
 
              Liked - I started to write networking codes. 
-             Learned - 
-             Lacked - 
-             Longed for - 
+             Learned - While in the playing test, I got lots of reviews for my game.
+             Lacked - We had play testing and guest interview and couldn't work on my game a lot.
+             Longed for - I guess I should decide what to do in time left.
 
 3.  Week Review
+  
+             This week, I was suppose to work on multi play mode. But, I found out my game should work on what to send each other and work on with multi mode MVP stuff. I've done pretty well on first player mode, and what is needed on multi mode and I think I could finish my networking codes by next weekend.
