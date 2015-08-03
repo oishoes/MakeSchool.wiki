@@ -45,6 +45,6 @@
 3.  Week Review
   
              This week, I was suppose to work on multi play mode.
-But, I found out my game should work on what to send each other and work on with multi mode MVP stuff.
-I've done pretty well on first player mode, and what is needed on multi mode and
-I think I could finish my networking codes by next weekend.
+             But, I found out my game should work on what to send each other and work on with multi mode MVP stuff.
+             I've done pretty well on first player mode, and what is needed on multi mode and
+             I think I could finish my networking codes by next weekend.
