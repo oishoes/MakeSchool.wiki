@@ -65,21 +65,18 @@ There will be recovery item between the rock and you can't get them while you ar
 * Add sound effects and BGM
 
 ### Week 3 (7/27 - 7/31/2015)
-* Prepare the lobby to matching
-* Sync up to 4 people
-* Make Multiplay GameScene
-
-### Week 4 (8/3 - 8/7/2015) - _finishing core gameplay_
 * Blush up images and animations
 * Add characters if possible
 * Improve network issues
+* Decide networking game play
 
-### Week 5 (8/10 - 8/14/2015)
+### Week 4 (8/3 - 8/7/2015) - _finishing core gameplay_
+* Prepare the lobby to matching
+* Sync up to 2 people
+* Make Multiplay Mode
+
+### Week 5 (8/10 - 8/12/2015)
 * Continue to refine animations, assets, and game balance
 * Integrate analytics
 * Screenshots
 * Write game description for App store
-
-### Week 6 (8/11 - 8/15/2014) - _finishing the polish_
-* Adjust the game balance
-* Determine what other polish is needed
