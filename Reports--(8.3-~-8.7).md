@@ -14,17 +14,17 @@
 
       2.2 Tue
 
-             Liked - hmm
-             Learned - 
-             Lacked - 
-             Longed for - 
+             Liked - I got problem in my game, not to be easily implement multiplay mode because of the scene.
+             Learned - I definitely use scene manager to keep my game, not to implement in a game that has multimode or similar to that.
+             Lacked - I got stuck in cocos animation again but getting known day by day.
+             Longed for - Nothing.
 
       2.3 Wed
 
-             Liked - 
-             Learned - 
-             Lacked - 
-             Longed for - 
+             Liked - I finished to set the multi mode and single mode character and most of the network works now.
+             Learned - Shouldn't use cocos studio animation for simultaneously spawning text or images.
+             Lacked - Speed for coding.
+             Longed for - Time.
 
 
       2.4 Thu
