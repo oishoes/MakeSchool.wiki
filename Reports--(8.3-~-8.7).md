@@ -29,18 +29,18 @@
 
       2.4 Thu
 
-             Liked - 
-             Learned - 
-             Lacked - 
-             Longed for - 
+             Liked - I blushed up my multi play mode and now it's fun to play.
+             Learned - Game state for multi play is really hard to maintain.
+             Lacked - I should have done my multi implement last week.
+             Longed for - I wish I could go back time and think about implementing single and multi.
 
       2.5 Fri
 
-             Liked - 
-             Learned - 
-             Lacked - 
-             Longed for - 
+             Liked - Blushed up my single play mode and fixed some ui.
+             Learned - Cocos animations and some score rank for the game.
+             Lacked - Maintaining vector for the rank.
+             Longed for - Time.
 
 3.  Week Review
   
-             
+             All I need to implement from now on is Ranking and Score Rank.
