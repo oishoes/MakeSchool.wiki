@@ -1,46 +1,48 @@
 #Finishing a playable build
 
 1.  This week's plan
-* Make Multiplay Mode
+* Continue to refine animations, assets, and game balance
+* Integrate analytics
+* Screenshots
+* Write game description for App store
 
 2.  Daily Review
 
       2.1  Mon
 
-             Liked - I decided my final plan for my multiplay mode.
-             Learned - Synchronization for rhythm game would be quite difficult. 
-             Lacked - I should learn mode about Apple MultiConnectivity Network.
-             Longed for - I wish I could finish my network by this week and work with single mode on the weekend.
+             Liked - I finished my game implementation and now I can move to shipping from tomorrow.
+             Learned - Learned how to maintain json file with google docs and use them easily.
+             Lacked - I took some time on result page ui and found out I had no sense of art.
+             Longed for - I wish there are no bugs in the game(don't have time to fix'em by now)
 
       2.2 Tue
 
-             Liked - I got problem in my game, not to be easily implement multiplay mode because of the scene.
-             Learned - I definitely use scene manager to keep my game, not to implement in a game that has multimode or similar to that.
-             Lacked - I got stuck in cocos animation again but getting known day by day.
-             Longed for - Nothing.
+             Liked - 
+             Learned - 
+             Lacked - 
+             Longed for - 
 
       2.3 Wed
 
-             Liked - I finished to set the multi mode and single mode character and most of the network works now.
-             Learned - Shouldn't use cocos studio animation for simultaneously spawning text or images.
-             Lacked - Speed for coding.
-             Longed for - Time.
-
+             Liked - 
+             Learned - 
+             Lacked - 
+             Longed for - 
 
       2.4 Thu
 
-             Liked - I blushed up my multi play mode and now it's fun to play.
-             Learned - Game state for multi play is really hard to maintain.
-             Lacked - I should have done my multi implement last week.
-             Longed for - I wish I could go back time and think about implementing single and multi.
+             Liked - 
+             Learned - 
+             Lacked - 
+             Longed for - 
 
       2.5 Fri
-
-             Liked - Blushed up my single play mode and fixed some ui.
-             Learned - Cocos animations and some score rank for the game.
-             Lacked - Maintaining vector for the rank.
-             Longed for - Time.
+      
+             Liked - 
+             Learned - 
+             Lacked - 
+             Longed for - 
 
 3.  Week Review
   
-             All I need to implement from now on is Ranking and Score Rank.
+             a
