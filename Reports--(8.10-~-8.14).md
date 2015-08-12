@@ -17,10 +17,10 @@
 
       2.2 Tue
 
-             Liked - 
-             Learned - 
-             Lacked - 
-             Longed for - 
+             Liked - I finished implementing first version of my game and created icon and launch images.
+             Learned - I came across into an complex bug today and found out some debug techniques.
+             Lacked - The bug I got today took too much time for today.
+             Longed for - Making fun game is really difficult. Time scheduling could be the key.
 
       2.3 Wed
 
