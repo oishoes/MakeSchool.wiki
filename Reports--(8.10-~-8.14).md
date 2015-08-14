@@ -24,25 +24,28 @@
 
       2.3 Wed
 
-             Liked - 
-             Learned - 
-             Lacked - 
-             Longed for - 
+             Liked - I fixed the resolution for ipad.
+             Learned - Hardness of multi screen resolution.
+             Lacked - I should have made my game for multi resolution at first.
+             Longed for - Some technique and practices for multi resolution.
 
       2.4 Thu
 
-             Liked - 
-             Learned - 
-             Lacked - 
-             Longed for - 
+             Liked - I fixed my bug for cocos studio and made all images for itunes connect.
+             Learned - I came across into a bug for cocos studio which some of the other students got in and I fixed it.
+             Lacked - I hate cocos studio sometimes.
+             Longed for - More implove for cocos studio.
 
       2.5 Fri
       
-             Liked - 
-             Learned - 
-             Lacked - 
-             Longed for - 
+             Liked - I shipped my game in the morning!!!!!!!
+             Learned - How MVP is important for us and how hard to keep the deadline.
+             Lacked - I couldn't implement analytics and ads.
+             Longed for - I'll implement more stuff and update them twice a month!!!
 
 3.  Week Review
   
-             a
+    I was able to finish my game and shipped to Apple!
+    According to the difficulty of multiplayer mode, I almost gave up my first idea.
+    In spite of having not enough time for the multi mode, I finished them in a week.
+    It was such a hard time but I really wanted to play and make what I wanted.
